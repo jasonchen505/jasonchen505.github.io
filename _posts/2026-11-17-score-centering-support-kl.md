@@ -1,5 +1,6 @@
 ---
 title: "把 trainer 限制到采样支持集，SC 会变吗？"
+sc_part: 8
 date: "2026-11-17 00:00:00 -0800"
 description: "把 trainer 归一化到历史采样支持集，为什么纯 Score Centering 的更新不变，KL 却少了一项？从概率质量约束到稀疏反传，拆解这个差别。"
 toc: [{"title":"1. 归一化改变了 score，却被中心化抵消","anchor":"centering-invariance"},{"title":"2. 同样的归一化，为什么改变了 KL？","anchor":"support-mass"},{"title":"3. 稀疏反传保留了哪种更新","anchor":"sparse-backprop"},{"title":"4. 别把两种“少算一些 token”混在一起","anchor":"top-k-tail"}]

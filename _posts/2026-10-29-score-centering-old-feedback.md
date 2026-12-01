@@ -1,5 +1,6 @@
 ---
 title: "旧反馈何时该停止推动模型？从 SC 到残差目标"
+sc_part: 2
 date: "2026-10-29 00:00:00 -0700"
 description: "旧 advantage 应该推动模型多久？比较 SC、KLPO 与 BPO 的局部目标，讨论残差、目标完成度与旧能力保留。"
 toc: [{"title": "1. 固定旧反馈后，纯 SC 何时停止", "anchor": "fixed-feedback"}, {"title": "2. SC 加 KL 与 KLPO 的局部目标", "anchor": "sc-kl-klpo"}, {"title": "3. 残差变大，也可能来自有益的超越", "anchor": "beyond-old-targets"}, {"title": "4. BPO 需要看实际采用的更新系数", "anchor": "bpo-update-coefficients"}, {"title": "5. 从拟合旧目标到保留旧能力", "anchor": "retaining-old-capabilities"}]

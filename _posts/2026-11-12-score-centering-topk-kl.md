@@ -1,5 +1,6 @@
 ---
 title: "用 SC 的 top-k 算“精确 KL”，究竟精确了什么？"
+sc_part: 7
 date: "2026-11-12 00:01:00 -0800"
 description: "复用 Score Centering 的 top-k 概率，得到的是哪一种精确 KL？从合并 tail 的目标出发，区分估计噪声与正则化目标的变化。"
 toc: [{"title": "1. 单 token 估计原本在估计什么", "anchor": "single-token-estimate"}, {"title": "2. top-k 中心对应一个更粗的 KL", "anchor": "coarse-kl"}, {"title": "3. 一个 KL 为零，另一个仍在推动模型", "anchor": "tail-counterexample"}, {"title": "4. 怎样解释新的训练对照", "anchor": "training-comparisons"}]

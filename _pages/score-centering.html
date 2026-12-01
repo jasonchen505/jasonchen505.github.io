@@ -1,0 +1,26 @@
+---
+layout: default
+title: Score Centering
+permalink: /blog/score-centering/
+author_profile: true
+blog_page: true
+description: Score Centering 系列：从重要性采样到梯度、KL、蒸馏与策略更新。
+---
+{% assign series_posts = site.posts | where_exp: "post", "post.sc_part != nil" | sort: "sc_part" %}
+<div class="blog-index">
+  <a class="blog-back" href="{{ '/blog/' | relative_url }}" target="_self">&larr; Blog</a>
+  <header class="blog-index-header">
+    <p class="blog-eyebrow">Research Series · {{ series_posts.size }} articles</p>
+    <h1>Score Centering</h1>
+    <p lang="zh-CN">从 score 的零均值出发，追踪采样、反馈和约束怎样改变一次策略更新。第一次读可以从第 1 篇开始。</p>
+  </header>
+  <ol class="blog-series-list">
+    {% for post in series_posts %}
+    <li class="blog-entry" lang="zh-CN">
+      <p class="blog-meta">第 {{ post.sc_part }} 篇{% if forloop.first %} · 从这里开始{% endif %}<span aria-hidden="true">·</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time></p>
+      <h2><a href="{{ post.url | relative_url }}" target="_self">{{ post.title | escape }}</a></h2>
+      {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</div>

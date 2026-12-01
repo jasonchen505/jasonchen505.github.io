@@ -1,5 +1,6 @@
 ---
 title: "PPO + Score Centering：baseline 为什么仍会改变更新？"
+sc_part: 4
 date: "2026-10-31 00:00:00 -0700"
 description: "两个分支各自零均值，为什么仍不能保证 baseline 不变性？从 PPO 裁剪分支、一个两动作反例与代码中的校正位置分析实际更新。"
 toc: [{"title": "1. 固定权重下的 baseline 不变性", "anchor": "baseline-invariance"}, {"title": "2. PPO 按反馈选择分支", "anchor": "feedback-branch-selection"}, {"title": "3. 两个直接梯度都为零的反例", "anchor": "zero-direct-gradient-example"}, {"title": "4. 代码中裁剪与中心校正的位置", "anchor": "clipping-and-centering"}]

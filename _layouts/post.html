@@ -1,10 +1,16 @@
 ---
 layout: default
 ---
+{% assign back_url = '/blog/' %}
+{% assign back_label = 'Blog' %}
+{% if page.sc_part %}
+  {% assign back_url = '/blog/score-centering/' %}
+  {% assign back_label = 'Score Centering' %}
+{% endif %}
 <div class="blog-post">
-  <a class="blog-back" href="{{ '/blog/' | relative_url }}" target="_self">&larr; All posts</a>
+  <a class="blog-back" href="{{ back_url | relative_url }}" target="_self">&larr; {{ back_label }}</a>
   <header class="blog-post-header">
-    <p class="blog-eyebrow">Research Notes</p>
+    <p class="blog-eyebrow">{% if page.sc_part %}Score Centering · Part {{ page.sc_part }}{% else %}Research Notes{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
     <p class="blog-meta">Yizhou Chen <span aria-hidden="true">·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
   </header>
@@ -22,5 +28,5 @@ layout: default
     {{ content }}
   </div>
   {% include post-citation.html %}
-  <footer class="blog-post-footer"><a href="{{ '/blog/' | relative_url }}" target="_self">&larr; All posts</a></footer>
+  <footer class="blog-post-footer"><a href="{{ back_url | relative_url }}" target="_self">&larr; {{ back_label }}</a></footer>
 </div>

@@ -1,5 +1,6 @@
 ---
 title: "Score Centering & Importance Sampling：从零均值到策略更新"
+sc_part: 1
 date: "2026-10-27 00:00:00 -0700"
 description: "从 score 的零均值出发，理解 Score Centering、Importance Sampling 与策略更新的关系，以及裁剪、筛选和中心近似的边界。"
 toc: [{"title": "1. 从非零均值到 SC", "anchor": "from-score-to-sc"}, {"title": "2. JPC 给出的局部策略解释", "anchor": "jpc-policy-interpretation"}, {"title": "3. IS、裁剪与筛选", "anchor": "is-clipping-selection"}, {"title": "4. 中心的近似与实现", "anchor": "center-approximation"}, {"title": "5. 从局部性质到策略更新", "anchor": "policy-updates"}]

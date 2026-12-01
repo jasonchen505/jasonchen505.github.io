@@ -34,12 +34,17 @@
 .blog-entry h2 a { color: var(--blog-ink); text-decoration: none; }
 .blog-entry h2 a:hover { color: var(--blog-accent); }
 .blog-entry > p { color: var(--blog-muted); font-size: 0.8rem; line-height: 1.85; }
-.blog-index .blog-read, .blog-post .blog-back, .blog-post-footer a {
+.blog-series-card { border: 1px solid var(--blog-line); border-radius: 8px; background: #f6f8fb; padding: 1.35rem 1.45rem; }
+.blog-series-card .blog-eyebrow { color: var(--blog-accent); margin-bottom: 0; }
+.blog-series-list { list-style: none; margin: 0; padding: 0; }
+.blog-series-list .blog-meta { margin: 0; }
+.blog-series-list .blog-entry > p:last-child { margin-bottom: 0; }
+.blog-index .blog-read, .blog-back, .blog-post-footer a {
   color: var(--blog-accent);
   font-size: 0.75rem;
   text-decoration: none;
 }
-.blog-index .blog-read:hover, .blog-post .blog-back:hover, .blog-post-footer a:hover { text-decoration: underline; }
+.blog-index .blog-read:hover, .blog-back:hover, .blog-post-footer a:hover { text-decoration: underline; }
 .blog-post .blog-back { display: inline-block; margin: 0.5rem 0 1.8rem; }
 .blog-post-header { padding-bottom: 1.3rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--blog-line); }
 .blog-post-header .blog-meta { margin-bottom: 0; }

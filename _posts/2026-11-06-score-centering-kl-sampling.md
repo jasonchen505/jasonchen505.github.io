@@ -1,5 +1,6 @@
 ---
 title: "SC 加 KL：正则用哪个 token，会改变什么？"
+sc_part: 5
 date: "2026-11-06 00:00:00 -0800"
 description: "KL 正则用实际 token，还是复用 SC 的辅助样本？比较两种无偏估计如何共享随机性，以及为什么不存在统一的方差排序。"
 toc: [{"title": "1. 先固定要估计的更新", "anchor": "target-update"}, {"title": "2. 同一个 KL，怎样与 SC 共用随机性", "anchor": "shared-randomness"}, {"title": "3. 为什么不存在统一的方差排序", "anchor": "variance-ordering"}, {"title": "4. 把区别落实到代码", "anchor": "implementation"}]

@@ -12,14 +12,25 @@ description: Notes on research and engineering.
     <h1>Blog</h1>
     <p>Notes on ideas, methods, and implementation.</p>
   </header>
-  {% for post in site.posts %}
+  {% assign series_posts = site.posts | where_exp: "post", "post.sc_part != nil" %}
+  {% assign other_posts = site.posts | where_exp: "post", "post.sc_part == nil" %}
+  {% if series_posts.size > 0 %}
+  <article class="blog-entry blog-series-card">
+    <p class="blog-eyebrow">Series · {{ series_posts.size }} articles</p>
+    <h2><a href="{{ '/blog/score-centering/' | relative_url }}" target="_self">Score Centering</a></h2>
+    <p lang="zh-CN">从 Score Centering 与重要性采样的基础，读到裁剪、KL、蒸馏，以及旧反馈如何改变策略更新。</p>
+    <a class="blog-read" href="{{ '/blog/score-centering/' | relative_url }}" target="_self">Explore the series <span aria-hidden="true">&rarr;</span></a>
+  </article>
+  {% endif %}
+  {% for post in other_posts %}
   <article class="blog-entry">
     <time class="blog-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
     <h2><a href="{{ post.url | relative_url }}" target="_self">{{ post.title | escape }}</a></h2>
     {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
     <a class="blog-read" href="{{ post.url | relative_url }}" target="_self">Read article <span aria-hidden="true">&rarr;</span></a>
   </article>
-  {% else %}
-  <p>No posts yet.</p>
   {% endfor %}
+  {% if site.posts.size == 0 %}
+  <p>No posts yet.</p>
+  {% endif %}
 </div>

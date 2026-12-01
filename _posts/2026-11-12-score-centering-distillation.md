@@ -1,5 +1,6 @@
 ---
 title: "SC 用在蒸馏里，究竟改变了什么？"
+sc_part: 6
 date: "2026-11-12 00:00:00 -0800"
 description: "比较普通蒸馏更新与 Score Centering 的局部目标：平方残差、残差方差，以及为何同一个完成点不保证同样的训练效果。"
 toc: [{"title": "1. 旧样本上的反馈，可以随学生变化", "anchor": "feedback-on-old-samples"}, {"title": "2. SC 把平方残差变成了方差残差", "anchor": "residual-variance"}, {"title": "3. 实现时，重算反馈与停止梯度要同时成立", "anchor": "recompute-and-detach"}, {"title": "4. 同一个完成点，为什么不保证同样的效果", "anchor": "same-optimum-different-updates"}]

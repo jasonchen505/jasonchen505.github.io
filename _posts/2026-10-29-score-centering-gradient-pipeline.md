@@ -1,5 +1,6 @@
 ---
 title: "Score Centering 之后，梯度还在估计什么？"
+sc_part: 3
 date: "2026-10-29 00:01:00 -0700"
 description: "沿完整梯度链路检查奖励归一化、长度聚合与 baseline，理解哪些操作保留条件零均值，哪些改变最终更新。"
 toc: [{"title": "1. 条件零均值保留了什么", "anchor": "conditional-centering"}, {"title": "2. 奖励归一化如何重加权任务", "anchor": "reward-normalization"}, {"title": "3. 长度聚合与随机分母", "anchor": "length-aggregation"}, {"title": "4. baseline 的数据来源也属于估计器", "anchor": "baseline-data"}, {"title": "5. 近似 baseline 与近似 SC 的联合误差", "anchor": "joint-approximation-error"}]
