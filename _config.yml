@@ -11,8 +11,8 @@ description              : "Master's student in Computer Science at Zhejiang Uni
 repository               : "jasonchen505/jasonchen505.github.io"
 google_scholar_stats_use_cdn : true
 
-# google analytics
-google_analytics_id      :  OHWLWRIAAAAJ # get google_analytics_id from https://analytics.google.com/analytics/
+# Site analytics
+goatcounter_endpoint     : "https://jasonchen505.goatcounter.com/count"
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
