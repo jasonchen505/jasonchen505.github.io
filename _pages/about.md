@@ -48,3 +48,4 @@ I'm a master's student in Computer Science at Zhejiang University. I received my
 - **Alibaba InferSim** ([#20](https://github.com/alibaba/InferSim/pull/20)): Fixed attention MFU configuration for MLA prefill simulation.
 - **MLC-AI pith-train** ([#112](https://github.com/mlc-ai/pith-train/pull/112)): Clarified the limitations of FP8 memory estimates.
 - **REA** ([#2693](https://github.com/morluto/rea/pull/2693)): Preserved mcp doctor output format on argument errors.
+- **MIT HAN Lab EvolvingInfra** ([#49](https://github.com/mit-han-lab/EvolvingInfra/pull/49)): Made exact replay reproducible by rejecting conflicting token records.
