@@ -43,8 +43,16 @@ I'm a master's student in Computer Science at Zhejiang University. I received my
 - **NVIDIA NeMo Molt** ([#197](https://github.com/NVIDIA-NeMo/labs-molt/pull/197)): Adapted DAPO and ProRL reward shaping for multi-turn agents.
 - **Tencent Hunyuan UniRL** ([#631](https://github.com/Tencent-Hunyuan/UniRL/pull/631)): Fixed vLLM-Omni rollout logprob handling.
 - **AgenticArXiv-RL** ([#113](https://github.com/Algorineko/AgenticArXiv-RL/pull/113), [#114](https://github.com/Algorineko/AgenticArXiv-RL/pull/114)): Fixed tool-result scoring and zero-variance reward classification in GRPO.
-- **NVIDIA NeMo ProRL-Agent-Server** ([#58](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server/pull/58)): Fixed omitted-key reporting in truncated records.
-- **vLLM Speculators** ([#1200](https://github.com/vllm-project/speculators/pull/1200)): Improved vocabulary-mapping utility correctness.
-- **Alibaba InferSim** ([#20](https://github.com/alibaba/InferSim/pull/20)): Fixed attention MFU configuration for MLA prefill simulation.
-- **MLC-AI pith-train** ([#112](https://github.com/mlc-ai/pith-train/pull/112)): Clarified the limitations of FP8 memory estimates.
-- **REA** ([#2693](https://github.com/morluto/rea/pull/2693)): Preserved mcp doctor output format on argument errors.
+- **MIT HAN Lab EvolvingInfra** ([#49](https://github.com/mit-han-lab/EvolvingInfra/pull/49)): Made exact replay reproducible by rejecting conflicting token records.
+
+<details>
+  <summary style="cursor: pointer;"><strong>More contributions</strong></summary>
+  <ul>
+    <li><strong>Alibaba InferSim</strong> (<a href="https://github.com/alibaba/InferSim/pull/20">#20</a>)</li>
+    <li><strong>vLLM Speculators</strong> (<a href="https://github.com/vllm-project/speculators/pull/1200">#1200</a>)</li>
+    <li><strong>NVIDIA NeMo ProRL-Agent-Server</strong> (<a href="https://github.com/NVIDIA-NeMo/ProRL-Agent-Server/pull/58">#58</a>)</li>
+    <li><strong>MLC-AI pith-train</strong> (<a href="https://github.com/mlc-ai/pith-train/pull/112">#112</a>)</li>
+    <li><strong>REA</strong> (<a href="https://github.com/morluto/rea/pull/2693">#2693</a>)</li>
+    <li><strong>penguin-harness</strong> (<a href="https://github.com/Prism-Shadow/penguin-harness/pull/1986">#1986</a>)</li>
+  </ul>
+</details>
