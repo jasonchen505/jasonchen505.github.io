@@ -97,6 +97,22 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+.homepage-content {
+    font-size: 17px;
+    line-height: 1.65;
+}
+.homepage-content h1 { margin-top: 1.55em; }
+.homepage-content h2 { margin: 1.1em 0 0.3em; line-height: 1.4; }
+.homepage-content p { margin-bottom: 0.85em; }
+.homepage-content a, .homepage-content a:visited {
+    color: #245ea8;
+    text-underline-offset: 0.15em;
+}
+@media (max-width: 600px) {
+    .homepage-content { font-size: 16px; }
+    .greedy-nav .visible-links a { margin: 0 0.5rem; }
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;

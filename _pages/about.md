@@ -17,22 +17,32 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a master's student in Computer Science at Zhejiang University. I received my bachelor's degree in Computer Engineering from Zhejiang University in 2025. My research interests include large language models, agents, training and inference systems, search and recommendation, distributed learning, and AI safety and privacy. My approach to research begins with observing phenomena, exploring possible explanations, developing theories, and testing their implications to arrive at solutions or methods. I'm always happy to connect with others who share these interests or a similar approach to research.
+I'm a master's student in Computer Science at Zhejiang University, where I earned my bachelor's degree in Computer Engineering in 2025.
 
+My research interests include AI agents, search and recommendation, AI safety, and infrastructure for training and inference.
 
+I like to start with an observation, consider competing explanations, and develop theories whose predictions I can test. I use what I learn to design new methods. I'm always happy to connect with others who share these interests or this approach to research.
 
-# 📝 Publications 
-(\*: Equal Contribution; ${}^\dagger$: Corresponding Author)
+# 📝 Publications
 
 ## Strategic Unlearnable Example Portfolios for Accountable Image Privacy
-**Yizhou Chen**, Meng Zhang
-- ECCVW2026
+**Yizhou Chen**, Meng Zhang<br>
+[ECCVW 2026](https://fd301.github.io/PFATCV26ECCV/)
 
 ## Personalized Local Differentially Private Federated Learning with Adaptive Client Sampling
-**Yizhou Chen**\*, Wangjie Xu\*, Xincheng Wu\*, Meng Zhang, Bing Luo
--  [[ICASSP2024](https://ieeexplore.ieee.org/abstract/document/10447542)][[Paper](https://github.com/jasonchen505/AdaDPFedAvg/blob/main/icassp2024.pdf)]
+**Yizhou Chen**\*, Wangjie Xu\*, Xincheng Wu\*, Meng Zhang, Bing Luo<br>
+[ICASSP 2024](https://ieeexplore.ieee.org/abstract/document/10447542) · [Paper](https://github.com/jasonchen505/AdaDPFedAvg/blob/main/icassp2024.pdf) · [Code](https://github.com/jasonchen505/AdaDPFedAvg)
 
+<small>* Equal contribution</small>
 
+# ✍️ Research Notes {#research-notes}
+
+{% assign sc_posts = site.posts | where_exp: "post", "post.sc_part != nil" %}
+**[Score Centering]({{ '/blog/score-centering/' | relative_url }}){:target="_self"}** · {{ sc_posts.size }} articles in Chinese
+
+I write about how sampling, clipping, and KL regularization change policy gradients in off-policy reinforcement learning for language models.
+
+[All blog posts →]({{ '/blog/' | relative_url }}){:target="_self"}
 
 # 💻 Internships
 - *2025.12 - 2026.05*, Agent Training and Multimodal Inference Intern at Tencent Youtu Lab.
