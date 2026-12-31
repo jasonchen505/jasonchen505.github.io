@@ -55,6 +55,7 @@ I write about how sampling, clipping, and KL regularization change policy gradie
 - **NVIDIA NeMo Molt** ([#197](https://github.com/NVIDIA-NeMo/labs-molt/pull/197)): Adapted DAPO and ProRL reward shaping for multi-turn agents.
 - **Tencent Hunyuan UniRL** ([#631](https://github.com/Tencent-Hunyuan/UniRL/pull/631)): Fixed vLLM-Omni rollout logprob handling.
 - **AgenticArXiv-RL** ([#113](https://github.com/Algorineko/AgenticArXiv-RL/pull/113), [#114](https://github.com/Algorineko/AgenticArXiv-RL/pull/114)): Fixed tool-result scoring and zero-variance reward classification in GRPO.
+- **ZJU-REAL SDAR** ([#62](https://github.com/ZJU-REAL/SDAR/pull/62), [#63](https://github.com/ZJU-REAL/SDAR/pull/63)): Fixed validation metric bias from uneven batches and varying trajectory lengths.
 - **MIT HAN Lab EvolvingInfra** ([#49](https://github.com/mit-han-lab/EvolvingInfra/pull/49)): Made exact replay reproducible by rejecting conflicting token records.
 
 <details>
